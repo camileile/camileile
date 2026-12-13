@@ -1,121 +1,107 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
+  <img src="./assets/hero.svg" width="100%" alt="Hi, I'm Camile. Full stack developer. I build things end to end." />
+</picture>
+
 <div align="center">
+<br />
 
-# Hi, I'm Camile 👋
-
-**Full Stack Developer in training · Systems Analysis & Development student at IFPE**
-
-I like building things end to end: from the database to the interface people actually click on.
-
-<br/>
-
-<a href="https://github.com/camileile">
-  <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="mailto:camilea.lima@gmail.com">
-  <img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/cmaile_/">
-  <img src="https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white" />
-</a>
+<a href="mailto:camilea.lima@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-c0a1fd?style=for-the-badge&logo=gmail&logoColor=110b22" /></a>
+<a href="https://www.instagram.com/cmaile_/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-c0a1fd?style=for-the-badge&logo=instagram&logoColor=110b22" /></a>
+<a href="https://github.com/camileile?tab=repositories"><img alt="All my repos" src="https://img.shields.io/badge/All_my_repos-c0a1fd?style=for-the-badge&logo=github&logoColor=110b22" /></a>
 
 </div>
 
----
+I'm a full stack developer in training and a Systems Analysis & Development student at **IFPE Garanhuns**, in Pernambuco, Brazil. I like taking care of the whole thing: planning, database, API, and the interface people actually click on.
 
-## About me
+Most of what I know I learned by building. Right now I'm curious about **putting AI inside real applications**, **working with data** and **writing code that stays organized**.
 
-I'm a Systems Analysis and Development student at **IFPE – Garanhuns**, with a completed Web Programming course and a Data Analysis course in progress at **Senac**.
+<br />
 
-Most of what I know I learned by building: personal and academic projects where I take care of everything — planning, interface, API, database and putting it all together. I enjoy turning real problems into simple, well-organized solutions, and I'm especially curious about:
+## <img src="./assets/star.svg" width="26" alt="" /> Projects I'm proud of
 
-- 🌐 Full stack web development
-- 🤖 Integrating AI into real applications
-- 📊 Working with data
-- 🧱 Writing organized, readable code
+<a href="https://github.com/camileile/lumen"><img src="./assets/lumen.svg" width="100%" alt="Lumen: can you trust what you're reading?" /></a>
 
-📍 Garanhuns – PE, Brazil · 🏁 Recently took part in the **Hackathon Garanhuns Tech**
+Lumen uses AI to help you judge how reliable a web page or news article is. It's a web app, an API and a Chrome extension working together, and I'm modernizing it phase by phase, each one in its own branch and pull request.
 
----
+`Next.js` `TypeScript` `Express` `Prisma` `SQLite` `OpenRouter`
 
-## What I work with
+**[Try it live](https://lumen-ecru.vercel.app)** · **[See the code](https://github.com/camileile/lumen)**
+
+<br />
+
+<a href="https://github.com/camileile/ClipFlow"><img src="./assets/clipflow.svg" width="100%" alt="ClipFlow: paste a link, get the file." /></a>
+
+ClipFlow downloads public media from YouTube, TikTok, Instagram and X, and converts it to MP3. You see progress, speed and time left in real time, and you can cancel whenever you want. Behind the 2000s-software look there's rate limiting and URL validation.
+
+`Next.js` `TypeScript` `Python` `FastAPI` `yt-dlp` `FFmpeg`
+
+**[See the code](https://github.com/camileile/ClipFlow)**
+
+<br />
+
+<a href="https://benvicidades.com.br"><img src="./assets/benvi.svg" width="100%" alt="Benvi Cidades: city services, closer to people." /></a>
+
+Benvi Cidades is a modular platform for Brazilian city governments. Each city gets its own portal, where people find local services and opportunities, and city teams manage what they publish and follow the results.
+
+It has one shared base and a catalog of 12 areas, and each city picks the ones it needs. **Culture** and **Professionals** (a marketplace for local service providers) are ready to roll out, and others are on the way. I work on authentication, user management, access levels, business rules and the database model.
+
+`TypeScript` `Next.js` `Node.js` `MySQL`
+
+**[Visit the site](https://benvicidades.com.br)**
+
+<br />
+
+## <img src="./assets/star.svg" width="26" alt="" /> What I work with
 
 **Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6"/>
-  <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB"/>
-  <img src="https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=ED8B00"/>
-  <img src="https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1"/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1a1233?style=for-the-badge&logo=typescript&logoColor=c0a1fd" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a1233?style=for-the-badge&logo=javascript&logoColor=c0a1fd" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-1a1233?style=for-the-badge&logo=python&logoColor=c0a1fd" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-1a1233?style=for-the-badge&logo=openjdk&logoColor=c0a1fd" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-1a1233?style=for-the-badge" />
 </p>
 
 **Frontend**
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26"/>
-  <img src="https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6"/>
-  <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4"/>
+  <img alt="React" src="https://img.shields.io/badge/React-1a1233?style=for-the-badge&logo=react&logoColor=c0a1fd" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-1a1233?style=for-the-badge&logo=nextdotjs&logoColor=c0a1fd" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-1a1233?style=for-the-badge&logo=tailwindcss&logoColor=c0a1fd" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-1a1233?style=for-the-badge&logo=html5&logoColor=c0a1fd" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1a1233?style=for-the-badge&logo=css&logoColor=c0a1fd" />
 </p>
 
-**Backend & Data**
+**Backend and data**
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=node.js&logoColor=339933"/>
-  <img src="https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688"/>
-  <img src="https://img.shields.io/badge/Prisma-18181B?style=flat-square&logo=prisma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1"/>
-  <img src="https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=003B57"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-1a1233?style=for-the-badge&logo=nodedotjs&logoColor=c0a1fd" />
+  <img alt="Express" src="https://img.shields.io/badge/Express-1a1233?style=for-the-badge&logo=express&logoColor=c0a1fd" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1a1233?style=for-the-badge&logo=fastapi&logoColor=c0a1fd" />
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-1a1233?style=for-the-badge&logo=prisma&logoColor=c0a1fd" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-1a1233?style=for-the-badge&logo=mysql&logoColor=c0a1fd" />
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-1a1233?style=for-the-badge&logo=sqlite&logoColor=c0a1fd" />
 </p>
 
 **Tools**
 
 <p>
-  <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032"/>
-  <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=F24E1E"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-1a1233?style=for-the-badge&logo=git&logoColor=c0a1fd" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-1a1233?style=for-the-badge&logo=github&logoColor=c0a1fd" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-1a1233?style=for-the-badge&logo=figma&logoColor=c0a1fd" />
 </p>
 
----
+<br />
 
-## Projects I'm proud of
+## <img src="./assets/star.svg" width="26" alt="" /> Right now
 
-### 🔎 Lumen
-`Next.js · TypeScript · Node.js · Express · Prisma · SQLite · OpenRouter`
+- Studying Systems Analysis & Development at **IFPE**
+- Taking a Data Analysis course at **Senac**, after finishing Web Programming
+- Improving **Lumen** and starting new personal projects
+- Learning more about testing and good software practices
 
-A platform that uses AI to help analyze how reliable a web page or news article is. It has a web app, an API and a Chrome extension working together. I'm currently modernizing it step by step, with separate branches and pull requests for each phase.
+<br />
 
-### 🎧 ClipFlow
-`Next.js · TypeScript · Python · FastAPI · yt-dlp · FFmpeg`
-
-A web app to download public media from YouTube, TikTok, Instagram and X, with MP3 conversion. Shows real-time progress, speed and ETA, lets you cancel downloads, and has rate limiting and URL validation. The interface has a retro look inspired by 2000s software.
-
-### 🛠️ Benvi
-`TypeScript · Next.js · Node.js · MySQL`
-
-A platform built in modules to bring local services closer to the people who need them. The current module, **Benvi Profissionais**, is a marketplace that connects clients to service providers in their city. I work on authentication, user management, different access levels, business rules and the database model, with the backend organized in model, service and controller layers.
-
----
-
-## Right now
-
-```text
-📚 Studying Systems Analysis & Development at IFPE
-📊 Taking a Data Analysis course at Senac
-🔧 Improving Lumen and building new personal projects
-🌱 Learning more about testing and good software practices
-```
-
----
-
-<div align="center">
-
-<img height="165"
-src="https://github-readme-stats.vercel.app/api?username=camileile&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&include_all_commits=true" />
-
-<img height="165"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=camileile&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E" />
-
-</div>
+<a href="mailto:camilea.lima@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Got an idea? Let's build it. Send me an email." /></a>

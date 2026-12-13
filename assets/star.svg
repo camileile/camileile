@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label=""><title></title>
+<defs><clipPath id="c"><rect width="48" height="48" rx="28"/></clipPath>
+<radialGradient id="g1" cx="0" cy="0" r=".75"><stop stop-color="#3b2470"/><stop offset="1" stop-color="#3b2470" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="1" cy="1" r=".7"><stop stop-color="#3b2470"/><stop offset="1" stop-color="#3b2470" stop-opacity="0"/></radialGradient></defs>
+<style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#c)"><polygon points="24.0,4.0 29.2,18.9 44.9,19.2 32.4,28.7 36.9,43.8 24.0,34.8 11.1,43.8 15.6,28.7 3.1,19.2 18.8,18.9" fill="#9b6dff" /></g></svg>
