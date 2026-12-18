@@ -12,7 +12,7 @@
 
 </div>
 
-I'm a full stack developer in training and a Systems Analysis & Development student at **IFPE Garanhuns**, in Pernambuco, Brazil. I like taking care of the whole thing: planning, database, API, and the interface people actually click on.
+I'm a full stack developer in training and a Systems Analysis & Development student at **IFPE Garanhuns**, in Pernambuco, Brazil. I also finished the Web Programming and Data Analysis courses at **Senac Garanhuns**. I like taking care of the whole thing: planning, database, API, and the interface people actually click on.
 
 Most of what I know I learned by building. Right now I'm curious about **putting AI inside real applications**, **working with data** and **writing code that stays organized**.
 
@@ -37,6 +37,16 @@ Pulldown lets you save public videos from YouTube, TikTok, Instagram and X as MP
 `Next.js` `TypeScript` `Python` `FastAPI` `yt-dlp` `FFmpeg`
 
 **[See the code](https://github.com/camileile/Pulldown)** · **[Try it](https://pulldown-wine.vercel.app)**
+
+<br />
+
+<a href="https://github.com/camileile/relay"><img src="./assets/relay.svg" width="100%" alt="Relay: from PC to phone, over your Wi-Fi." /></a>
+
+Relay moves files and text between a Windows PC and a phone over your home Wi-Fi. No cloud, no account and nothing to install on the phone: the PC runs a small Go server and shows a QR code, and the phone opens the app in its browser. Pairing needs a PIN plus the same check number approved on both screens, and everything you send disappears after 15 minutes.
+
+`Go` `React` `TypeScript` `Tailwind CSS` `WebSocket` `Wails`
+
+**[See the code](https://github.com/camileile/relay)**
 
 <br />
 
@@ -110,7 +120,6 @@ It has one shared base and a catalog of 12 areas, and each city picks the ones i
 ## <img src="./assets/star.svg" width="26" alt="" /> Right now
 
 - Studying Systems Analysis & Development at **IFPE**
-- Finished the Web Programming and Data Analyst courses at **Senac**
 - Improving **Lumen** and starting new personal projects
 - Learning more about testing and good software practices
 
