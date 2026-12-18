@@ -29,8 +29,10 @@ jobs:
 
       - name: Generate SVGs
         env:
-          # PROFILE_TOKEN (opcional) inclui repositórios privados; sem ele, usa só dados públicos
-          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+          # Contribuições: token padrão (inclui o trabalho em organizações)
+          GH_TOKEN: ${{ github.token }}
+          # Repositórios e linguagens: PROFILE_TOKEN (opcional) inclui os privados
+          GH_REPOS_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: python scripts/build_profile.py
 
       - name: Commit if changed

@@ -3,6 +3,7 @@
 
 Uso:
   GH_TOKEN=... python scripts/build_profile.py            # dados reais (GitHub GraphQL)
+  GH_REPOS_TOKEN=...                                      # opcional: outro token só para repositórios
   python scripts/build_profile.py --sample                # dados de exemplo, para testar o visual
 
 Só usa a biblioteca padrão do Python, então roda no GitHub Actions sem instalar nada.
@@ -56,7 +57,7 @@ query($login: String!) {
 
 # ---------------------------------------------------------------- dados
 
-def fetch(token: str) -> dict:
+def query(token: str) -> dict:
     body = json.dumps({"query": QUERY, "variables": {"login": USER}}).encode()
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -67,8 +68,18 @@ def fetch(token: str) -> dict:
         data = json.load(r)
     if "errors" in data:
         raise SystemExit(f"Erro da API do GitHub: {data['errors']}")
-    u = data["data"]["user"]
-    cal = u["contributionsCollection"]["contributionCalendar"]
+    return data["data"]["user"]
+
+
+def fetch(token: str, repos_token: str | None = None) -> dict:
+    """Contribuições vêm de `token`; repositórios e linguagens de `repos_token`, se houver.
+
+    Um token fine-grained enxerga os repositórios privados, mas esconde as contribuições
+    feitas em organizações. Por isso o calendário usa o outro token.
+    """
+    cal_user = query(token)
+    u = query(repos_token) if repos_token else cal_user
+    cal = cal_user["contributionsCollection"]["contributionCalendar"]
     days = [(d["date"], d["contributionCount"]) for w in cal["weeks"] for d in w["contributionDays"]]
     langs: dict[str, list] = {}
     stars = 0
@@ -265,7 +276,7 @@ def main() -> None:
         token = os.environ.get("GH_TOKEN")
         if not token:
             raise SystemExit("Defina GH_TOKEN ou use --sample")
-        data = fetch(token)
+        data = fetch(token, os.environ.get("GH_REPOS_TOKEN") or None)
     today = dt.date.today().strftime("%b %d, %Y")
     OUT.mkdir(exist_ok=True)
     (OUT / "stats.svg").write_text(stats_svg(data, today), encoding="utf-8")
