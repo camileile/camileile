@@ -36,7 +36,7 @@ Pulldown lets you save public videos from YouTube, TikTok, Instagram and X as MP
 
 `Next.js` `TypeScript` `Python` `FastAPI` `yt-dlp` `FFmpeg`
 
-**[See the code](https://github.com/camileile/Pulldown)** · **[Try it](https://clip-flow-omega.vercel.app)**
+**[See the code](https://github.com/camileile/Pulldown)**
 
 <br />
 
