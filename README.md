@@ -30,13 +30,13 @@ Lumen uses AI to help you judge how reliable a web page or news article is. It's
 
 <br />
 
-<a href="https://github.com/camileile/ClipFlow"><img src="./assets/clipflow.svg" width="100%" alt="ClipFlow: paste a link, get the file." /></a>
+<a href="https://github.com/camileile/Pulldown"><img src="./assets/pulldown.svg" width="100%" alt="Pulldown: Paste the link. Pull the file." /></a>
 
-ClipFlow downloads public media from YouTube, TikTok, Instagram and X, and converts it to MP3. You see progress, speed and time left in real time, and you can cancel whenever you want. Behind the 2000s-software look there's rate limiting and URL validation.
+Pulldown lets you save public videos from YouTube, TikTok, Instagram and X as MP4 files or extract the audio as MP3. You can pick the quality and cancel a download at any time. I used server-sent events to stream progress, speed and time left from yt-dlp straight to the timeline.
 
 `Next.js` `TypeScript` `Python` `FastAPI` `yt-dlp` `FFmpeg`
 
-**[See the code](https://github.com/camileile/ClipFlow)**
+**[See the code](https://github.com/camileile/Pulldown)** · **[Try it](https://clip-flow-omega.vercel.app)**
 
 <br />
 
