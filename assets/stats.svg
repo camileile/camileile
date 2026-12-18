@@ -8,22 +8,22 @@
 <g clip-path="url(#c)"><rect width="1280" height="456" fill="#110b22"/><rect width="1280" height="456" fill="url(#g1)"/><rect width="1280" height="456" fill="url(#g2)"/>
 <circle class="tw" cx="60" cy="72" r="6" fill="#c0a1fd"/><text x="80" y="78" fill="#c0a1fd" font-size="17" font-weight="700" letter-spacing="3">MY GITHUB IN NUMBERS</text>
 <text x="1220" y="78" text-anchor="end" fill="#9a8cc4" font-size="15">updated Dec 18, 2026</text>
-<g class="in" style="animation-delay:0.10s"><rect x="60" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="88" y="184" fill="#f3edff" font-size="52" font-weight="700">1,064</text><text x="88" y="218" fill="#9a8cc4" font-size="17">contributions in the last year</text></g>
-<g class="in" style="animation-delay:0.22s"><rect x="356" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="384" y="184" fill="#f3edff" font-size="52" font-weight="700">9</text><text x="384" y="218" fill="#9a8cc4" font-size="17">day streak right now</text></g>
-<g class="in" style="animation-delay:0.34s"><rect x="652" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="680" y="184" fill="#f3edff" font-size="52" font-weight="700">9</text><text x="680" y="218" fill="#9a8cc4" font-size="17">longest streak (days)</text></g>
-<g class="in" style="animation-delay:0.46s"><rect x="948" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="976" y="184" fill="#f3edff" font-size="52" font-weight="700">19</text><text x="976" y="218" fill="#9a8cc4" font-size="17">repositories I own</text></g>
+<g class="in" style="animation-delay:0.10s"><rect x="60" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="88" y="184" fill="#f3edff" font-size="52" font-weight="700">1,067</text><text x="88" y="218" fill="#9a8cc4" font-size="17">contributions in the last year</text></g>
+<g class="in" style="animation-delay:0.22s"><rect x="356" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="384" y="184" fill="#f3edff" font-size="52" font-weight="700">10</text><text x="384" y="218" fill="#9a8cc4" font-size="17">day streak right now</text></g>
+<g class="in" style="animation-delay:0.34s"><rect x="652" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="680" y="184" fill="#f3edff" font-size="52" font-weight="700">10</text><text x="680" y="218" fill="#9a8cc4" font-size="17">longest streak (days)</text></g>
+<g class="in" style="animation-delay:0.46s"><rect x="948" y="112" width="272" height="132" rx="20" fill="#1a1233" stroke="#2f2457"/><text x="976" y="184" fill="#f3edff" font-size="52" font-weight="700">7</text><text x="976" y="218" fill="#9a8cc4" font-size="17">repositories I own</text></g>
 <text x="60" y="300" fill="#f3edff" font-size="20" font-weight="700">Languages I use the most</text>
 <clipPath id="bar"><rect x="60" y="322" width="1160" height="18" rx="9"/></clipPath><g clip-path="url(#bar)" class="grow">
-<rect x="60.0" y="322" width="501.6" height="18" fill="#3178c6"/>
-<rect x="561.0" y="322" width="430.1" height="18" fill="#3572A5"/>
-<rect x="990.5" y="322" width="104.3" height="18" fill="#663399"/>
-<rect x="1094.2" y="322" width="83.5" height="18" fill="#f1e05a"/>
-<rect x="1177.1" y="322" width="23.2" height="18" fill="#e34c26"/>
-<rect x="1199.7" y="322" width="20.1" height="18" fill="#b07219"/>
+<rect x="60.0" y="322" width="515.0" height="18" fill="#3178c6"/>
+<rect x="574.4" y="322" width="454.3" height="18" fill="#3572A5"/>
+<rect x="1028.1" y="322" width="106.5" height="18" fill="#663399"/>
+<rect x="1134.0" y="322" width="82.7" height="18" fill="#f1e05a"/>
+<rect x="1216.1" y="322" width="3.7" height="18" fill="#e34c26"/>
+<rect x="1219.2" y="322" width="1.4" height="18" fill="#C1F12E"/>
 </g>
-<circle cx="67" cy="372" r="7" fill="#3178c6"/><text x="84" y="378" fill="#f3edff" font-size="17">TypeScript <tspan fill="#9a8cc4">43.2%</tspan></text>
-<circle cx="357" cy="372" r="7" fill="#3572A5"/><text x="374" y="378" fill="#f3edff" font-size="17">Python <tspan fill="#9a8cc4">37.0%</tspan></text>
-<circle cx="647" cy="372" r="7" fill="#663399"/><text x="664" y="378" fill="#f3edff" font-size="17">CSS <tspan fill="#9a8cc4">8.9%</tspan></text>
+<circle cx="67" cy="372" r="7" fill="#3178c6"/><text x="84" y="378" fill="#f3edff" font-size="17">TypeScript <tspan fill="#9a8cc4">44.3%</tspan></text>
+<circle cx="357" cy="372" r="7" fill="#3572A5"/><text x="374" y="378" fill="#f3edff" font-size="17">Python <tspan fill="#9a8cc4">39.1%</tspan></text>
+<circle cx="647" cy="372" r="7" fill="#663399"/><text x="664" y="378" fill="#f3edff" font-size="17">CSS <tspan fill="#9a8cc4">9.1%</tspan></text>
 <circle cx="937" cy="372" r="7" fill="#f1e05a"/><text x="954" y="378" fill="#f3edff" font-size="17">JavaScript <tspan fill="#9a8cc4">7.1%</tspan></text>
-<circle cx="67" cy="406" r="7" fill="#e34c26"/><text x="84" y="412" fill="#f3edff" font-size="17">HTML <tspan fill="#9a8cc4">1.9%</tspan></text>
-<circle cx="357" cy="406" r="7" fill="#b07219"/><text x="374" y="412" fill="#f3edff" font-size="17">Java <tspan fill="#9a8cc4">1.7%</tspan></text></g></svg>
+<circle cx="67" cy="406" r="7" fill="#e34c26"/><text x="84" y="412" fill="#f3edff" font-size="17">HTML <tspan fill="#9a8cc4">0.3%</tspan></text>
+<circle cx="357" cy="406" r="7" fill="#C1F12E"/><text x="374" y="412" fill="#f3edff" font-size="17">Batchfile <tspan fill="#9a8cc4">0.1%</tspan></text></g></svg>
