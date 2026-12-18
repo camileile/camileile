@@ -52,6 +52,18 @@ It has one shared base and a catalog of 12 areas, and each city picks the ones i
 
 <br />
 
+## <img src="./assets/star.svg" width="26" alt="" /> My GitHub, updated every day
+
+<img src="./assets/contributions-3d.svg" width="100%" alt="3D chart of my contributions in the last year" />
+
+<br />
+
+<img src="./assets/stats.svg" width="100%" alt="My GitHub stats: contributions, streaks, repositories and top languages" />
+
+<sub>Both images are drawn in code by a <a href="./scripts/build_profile.py">Python script</a> and refreshed every day by GitHub Actions.</sub>
+
+<br />
+
 ## <img src="./assets/star.svg" width="26" alt="" /> What I work with
 
 **Languages**
@@ -98,7 +110,7 @@ It has one shared base and a catalog of 12 areas, and each city picks the ones i
 ## <img src="./assets/star.svg" width="26" alt="" /> Right now
 
 - Studying Systems Analysis & Development at **IFPE**
-- Taking a Data Analysis course at **Senac**, after finishing Web Programming
+- Finished the Web Programming and Data Analyst courses at **Senac**
 - Improving **Lumen** and starting new personal projects
 - Learning more about testing and good software practices
 
